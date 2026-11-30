@@ -8,6 +8,9 @@ def home():
 @app.route('/index')
 def login():
     return "login successful"
+@app.route('/order')
+def order():
+    return "order placed successfully"
 
 if __name__ == '__main__':
     app.run(debug=True)
